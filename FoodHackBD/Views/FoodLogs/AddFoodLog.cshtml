@@ -1,34 +1,56 @@
 ﻿@model FoodLog
-<h2>Add Food Log</h2>
 
-<form method="post">
-    <div class="mb-3">
-        <label asp-for="ItemName" class="form-label">Item Name</label>
-        <input asp-for="ItemName" class="form-control" />
-    </div>
-    <div class="mb-3">
-        <label asp-for="Category" class="form-label">Category</label>
-        <input asp-for="Category" class="form-control" />
-    </div>
-    <div class="mb-3">
-        <label asp-for="Quantity" class="form-label">Quantity</label>
-        <input asp-for="Quantity" class="form-control" />
-    </div>
-    <div class="mb-3">
-        <label asp-for="LogDate" class="form-label">Log Date</label>
-        <input asp-for="LogDate" type="date" class="form-control" />
-    </div>
+@{
+    ViewData["Title"] = "Add Food Log";
+}
 
-    <!-- Upload dropdown -->
-    <div class="mb-3">
-        <label>Attach Uploaded File (Optional)</label>
-        <select class="form-select" asp-for="UploadId">
-            <option value="">-- None --</option>
-            @foreach (var file in ViewBag.Uploads as List<Upload>)
-            {
-                <option value="@file.Id">@file.FileName</option>
-            }
-        </select>
+<div class="container mt-5">
+    <div class="row justify-content-center">
+        <div class="col-md-6">
+            <div class="card shadow-sm">
+                <div class="card-header bg-primary text-white">
+                    <h4 class="mb-0">Add Food Log</h4>
+                </div>
+                <div class="card-body">
+                    <form method="post">
+                        <div class="mb-3">
+                            <label asp-for="ItemName" class="form-label">Item Name</label>
+                            <input asp-for="ItemName" class="form-control" />
+                        </div>
+                        <div class="mb-3">
+                            <label asp-for="Category" class="form-label">Category</label>
+                            <input asp-for="Category" class="form-control" />
+                        </div>
+                        <div class="mb-3">
+                            <label asp-for="Quantity" class="form-label">Quantity</label>
+                            <input asp-for="Quantity" class="form-control" />
+                        </div>
+                        <div class="mb-3">
+                            <label asp-for="LogDate" class="form-label">Log Date</label>
+                            <input asp-for="LogDate" type="date" class="form-control" />
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label">Attach Uploaded File (Optional)</label>
+                            <select class="form-select" asp-for="UploadId">
+                                <option value="">-- None --</option>
+                                @foreach (var file in ViewBag.Uploads as List<Upload>)
+                                {
+                                    <option value="@file.Id">@file.FileName</option>
+                                }
+                            </select>
+                        </div>
+
+                        <div class="d-grid">
+                            <button type="submit" class="btn btn-success btn-lg">
+                                <i class="bi bi-plus-circle"></i> Add Log
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
     </div>
-    <button class="btn btn-primary">Add Log</button>
-</form>
+</div>
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">

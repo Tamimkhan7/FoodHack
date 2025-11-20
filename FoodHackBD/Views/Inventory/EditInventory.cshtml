@@ -1,34 +1,54 @@
 ﻿@model Inventory
-<h2>Edit Inventory</h2>
-<form method="post">
-    <input type="hidden" asp-for="Id" />
-    <div class="mb-3">
-        <label asp-for="FoodItem"></label>
-        <input asp-for="FoodItem" class="form-control" />
-    </div>
-    <div class="mb-3">
-        <label asp-for="Quantity"></label>
-        <input asp-for="Quantity" class="form-control" />
-    </div>
-    <div class="mb-3">
-        <label asp-for="AddedDate"></label>
-        <input asp-for="AddedDate" type="date" class="form-control" />
-    </div>
-    <div class="mb-3">
-        <label asp-for="ExpiryDate"></label>
-        <input asp-for="ExpiryDate" type="date" class="form-control" />
-    </div>
-    <!-- Upload dropdown -->
-    <div class="mb-3">
-        <label>Attach Uploaded File (Optional)</label>
-        <select class="form-select" asp-for="UploadId">
-            <option value="">-- None --</option>
-            @foreach (var file in ViewBag.Uploads as List<Upload>)
-            {
-                <option value="@file.Id">@file.FileName</option>
-            }
-        </select>
-    </div>
+@{
+    ViewData["Title"] = "Edit Inventory";
+}
 
-    <button class="btn btn-success">Save Changes</button>
-</form>
+<div class="container mt-4">
+    <div class="card shadow-sm">
+        <div class="card-header bg-success text-white">
+            <h3>Edit Inventory</h3>
+        </div>
+        <div class="card-body">
+            <form method="post">
+                <input type="hidden" asp-for="Id" />
+
+                <div class="mb-3">
+                    <label asp-for="FoodItem" class="form-label">Food Item</label>
+                    <input asp-for="FoodItem" class="form-control" placeholder="Enter food item" />
+                    <span asp-validation-for="FoodItem" class="text-danger"></span>
+                </div>
+
+                <div class="mb-3">
+                    <label asp-for="Quantity" class="form-label">Quantity</label>
+                    <input asp-for="Quantity" class="form-control" placeholder="Enter quantity" />
+                    <span asp-validation-for="Quantity" class="text-danger"></span>
+                </div>
+
+                <div class="mb-3">
+                    <label asp-for="AddedDate" class="form-label">Added Date</label>
+                    <input asp-for="AddedDate" type="date" class="form-control" />
+                    <span asp-validation-for="AddedDate" class="text-danger"></span>
+                </div>
+
+                <div class="mb-3">
+                    <label asp-for="ExpiryDate" class="form-label">Expiry Date</label>
+                    <input asp-for="ExpiryDate" type="date" class="form-control" />
+                    <span asp-validation-for="ExpiryDate" class="text-danger"></span>
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">Attach Uploaded File (Optional)</label>
+                    <select class="form-select" asp-for="UploadId">
+                        <option value="">-- None --</option>
+                        @foreach (var file in ViewBag.Uploads as List<Upload>)
+                        {
+                            <option value="@file.Id">@file.FileName</option>
+                        }
+                    </select>
+                </div>
+
+                <button type="submit" class="btn btn-success w-100">Save Changes</button>
+            </form>
+        </div>
+    </div>
+</div>
