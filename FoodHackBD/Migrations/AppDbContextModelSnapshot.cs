@@ -227,6 +227,188 @@ namespace FoodHackBD.Migrations
                     b.HasIndex("UserId");
 
                     b.ToTable("Inventories");
+
+                    b.HasData(
+                        new
+                        {
+                            Id = 1,
+                            AddedDate = new DateTime(2025, 11, 21, 5, 18, 36, 152, DateTimeKind.Utc).AddTicks(393),
+                            ExpiryDate = new DateTime(2026, 5, 21, 5, 18, 36, 152, DateTimeKind.Utc).AddTicks(394),
+                            FoodItem = "Rice",
+                            Quantity = 50,
+                            UserId = new Guid("53dc6e8a-24b6-41a9-e08e-08de28b6b058")
+                        },
+                        new
+                        {
+                            Id = 2,
+                            AddedDate = new DateTime(2025, 11, 21, 5, 18, 36, 152, DateTimeKind.Utc).AddTicks(412),
+                            ExpiryDate = new DateTime(2026, 11, 21, 5, 18, 36, 152, DateTimeKind.Utc).AddTicks(412),
+                            FoodItem = "Oil",
+                            Quantity = 20,
+                            UserId = new Guid("53dc6e8a-24b6-41a9-e08e-08de28b6b058")
+                        },
+                        new
+                        {
+                            Id = 3,
+                            AddedDate = new DateTime(2025, 11, 21, 5, 18, 36, 152, DateTimeKind.Utc).AddTicks(415),
+                            ExpiryDate = new DateTime(2026, 11, 21, 5, 18, 36, 152, DateTimeKind.Utc).AddTicks(415),
+                            FoodItem = "Sugar",
+                            Quantity = 30,
+                            UserId = new Guid("53dc6e8a-24b6-41a9-e08e-08de28b6b058")
+                        },
+                        new
+                        {
+                            Id = 4,
+                            AddedDate = new DateTime(2025, 11, 21, 5, 18, 36, 152, DateTimeKind.Utc).AddTicks(418),
+                            ExpiryDate = new DateTime(2027, 11, 21, 5, 18, 36, 152, DateTimeKind.Utc).AddTicks(418),
+                            FoodItem = "Salt",
+                            Quantity = 15,
+                            UserId = new Guid("53dc6e8a-24b6-41a9-e08e-08de28b6b058")
+                        },
+                        new
+                        {
+                            Id = 5,
+                            AddedDate = new DateTime(2025, 11, 21, 5, 18, 36, 152, DateTimeKind.Utc).AddTicks(420),
+                            ExpiryDate = new DateTime(2026, 8, 21, 5, 18, 36, 152, DateTimeKind.Utc).AddTicks(420),
+                            FoodItem = "Flour",
+                            Quantity = 25,
+                            UserId = new Guid("53dc6e8a-24b6-41a9-e08e-08de28b6b058")
+                        },
+                        new
+                        {
+                            Id = 6,
+                            AddedDate = new DateTime(2025, 11, 21, 5, 18, 36, 152, DateTimeKind.Utc).AddTicks(422),
+                            ExpiryDate = new DateTime(2025, 12, 1, 5, 18, 36, 152, DateTimeKind.Utc).AddTicks(423),
+                            FoodItem = "Milk",
+                            Quantity = 40,
+                            UserId = new Guid("53dc6e8a-24b6-41a9-e08e-08de28b6b058")
+                        },
+                        new
+                        {
+                            Id = 7,
+                            AddedDate = new DateTime(2025, 11, 21, 5, 18, 36, 152, DateTimeKind.Utc).AddTicks(429),
+                            ExpiryDate = new DateTime(2025, 12, 5, 5, 18, 36, 152, DateTimeKind.Utc).AddTicks(430),
+                            FoodItem = "Eggs",
+                            Quantity = 300,
+                            UserId = new Guid("53dc6e8a-24b6-41a9-e08e-08de28b6b058")
+                        },
+                        new
+                        {
+                            Id = 8,
+                            AddedDate = new DateTime(2025, 11, 21, 5, 18, 36, 152, DateTimeKind.Utc).AddTicks(432),
+                            ExpiryDate = new DateTime(2025, 11, 28, 5, 18, 36, 152, DateTimeKind.Utc).AddTicks(432),
+                            FoodItem = "Chicken",
+                            Quantity = 50,
+                            UserId = new Guid("53dc6e8a-24b6-41a9-e08e-08de28b6b058")
+                        },
+                        new
+                        {
+                            Id = 9,
+                            AddedDate = new DateTime(2025, 11, 21, 5, 18, 36, 152, DateTimeKind.Utc).AddTicks(434),
+                            ExpiryDate = new DateTime(2025, 11, 28, 5, 18, 36, 152, DateTimeKind.Utc).AddTicks(434),
+                            FoodItem = "Beef",
+                            Quantity = 40,
+                            UserId = new Guid("53dc6e8a-24b6-41a9-e08e-08de28b6b058")
+                        },
+                        new
+                        {
+                            Id = 10,
+                            AddedDate = new DateTime(2025, 11, 21, 5, 18, 36, 152, DateTimeKind.Utc).AddTicks(436),
+                            ExpiryDate = new DateTime(2025, 11, 26, 5, 18, 36, 152, DateTimeKind.Utc).AddTicks(437),
+                            FoodItem = "Fish",
+                            Quantity = 60,
+                            UserId = new Guid("53dc6e8a-24b6-41a9-e08e-08de28b6b058")
+                        },
+                        new
+                        {
+                            Id = 11,
+                            AddedDate = new DateTime(2025, 11, 21, 5, 18, 36, 152, DateTimeKind.Utc).AddTicks(439),
+                            ExpiryDate = new DateTime(2025, 11, 28, 5, 18, 36, 152, DateTimeKind.Utc).AddTicks(439),
+                            FoodItem = "Tomato",
+                            Quantity = 80,
+                            UserId = new Guid("53dc6e8a-24b6-41a9-e08e-08de28b6b058")
+                        },
+                        new
+                        {
+                            Id = 12,
+                            AddedDate = new DateTime(2025, 11, 21, 5, 18, 36, 152, DateTimeKind.Utc).AddTicks(441),
+                            ExpiryDate = new DateTime(2025, 12, 21, 5, 18, 36, 152, DateTimeKind.Utc).AddTicks(441),
+                            FoodItem = "Potato",
+                            Quantity = 100,
+                            UserId = new Guid("53dc6e8a-24b6-41a9-e08e-08de28b6b058")
+                        },
+                        new
+                        {
+                            Id = 13,
+                            AddedDate = new DateTime(2025, 11, 21, 5, 18, 36, 152, DateTimeKind.Utc).AddTicks(443),
+                            ExpiryDate = new DateTime(2025, 12, 21, 5, 18, 36, 152, DateTimeKind.Utc).AddTicks(444),
+                            FoodItem = "Onion",
+                            Quantity = 70,
+                            UserId = new Guid("53dc6e8a-24b6-41a9-e08e-08de28b6b058")
+                        },
+                        new
+                        {
+                            Id = 14,
+                            AddedDate = new DateTime(2025, 11, 21, 5, 18, 36, 152, DateTimeKind.Utc).AddTicks(446),
+                            ExpiryDate = new DateTime(2026, 5, 21, 5, 18, 36, 152, DateTimeKind.Utc).AddTicks(446),
+                            FoodItem = "Garlic",
+                            Quantity = 10,
+                            UserId = new Guid("53dc6e8a-24b6-41a9-e08e-08de28b6b058")
+                        },
+                        new
+                        {
+                            Id = 15,
+                            AddedDate = new DateTime(2025, 11, 21, 5, 18, 36, 152, DateTimeKind.Utc).AddTicks(448),
+                            ExpiryDate = new DateTime(2026, 5, 21, 5, 18, 36, 152, DateTimeKind.Utc).AddTicks(448),
+                            FoodItem = "Ginger",
+                            Quantity = 12,
+                            UserId = new Guid("53dc6e8a-24b6-41a9-e08e-08de28b6b058")
+                        },
+                        new
+                        {
+                            Id = 16,
+                            AddedDate = new DateTime(2025, 11, 21, 5, 18, 36, 152, DateTimeKind.Utc).AddTicks(450),
+                            ExpiryDate = new DateTime(2026, 1, 21, 5, 18, 36, 152, DateTimeKind.Utc).AddTicks(451),
+                            FoodItem = "Carrot",
+                            Quantity = 25,
+                            UserId = new Guid("53dc6e8a-24b6-41a9-e08e-08de28b6b058")
+                        },
+                        new
+                        {
+                            Id = 17,
+                            AddedDate = new DateTime(2025, 11, 21, 5, 18, 36, 152, DateTimeKind.Utc).AddTicks(452),
+                            ExpiryDate = new DateTime(2026, 1, 21, 5, 18, 36, 152, DateTimeKind.Utc).AddTicks(453),
+                            FoodItem = "Cabbage",
+                            Quantity = 30,
+                            UserId = new Guid("53dc6e8a-24b6-41a9-e08e-08de28b6b058")
+                        },
+                        new
+                        {
+                            Id = 18,
+                            AddedDate = new DateTime(2025, 11, 21, 5, 18, 36, 152, DateTimeKind.Utc).AddTicks(455),
+                            ExpiryDate = new DateTime(2025, 12, 1, 5, 18, 36, 152, DateTimeKind.Utc).AddTicks(455),
+                            FoodItem = "Spinach",
+                            Quantity = 20,
+                            UserId = new Guid("53dc6e8a-24b6-41a9-e08e-08de28b6b058")
+                        },
+                        new
+                        {
+                            Id = 19,
+                            AddedDate = new DateTime(2025, 11, 21, 5, 18, 36, 152, DateTimeKind.Utc).AddTicks(457),
+                            ExpiryDate = new DateTime(2026, 11, 21, 5, 18, 36, 152, DateTimeKind.Utc).AddTicks(457),
+                            FoodItem = "Lentils",
+                            Quantity = 50,
+                            UserId = new Guid("53dc6e8a-24b6-41a9-e08e-08de28b6b058")
+                        },
+                        new
+                        {
+                            Id = 20,
+                            AddedDate = new DateTime(2025, 11, 21, 5, 18, 36, 152, DateTimeKind.Utc).AddTicks(459),
+                            ExpiryDate = new DateTime(2026, 5, 21, 5, 18, 36, 152, DateTimeKind.Utc).AddTicks(460),
+                            FoodItem = "Chili",
+                            Quantity = 5,
+                            UserId = new Guid("53dc6e8a-24b6-41a9-e08e-08de28b6b058")
+                        });
                 });
 
             modelBuilder.Entity("Microsoft.AspNetCore.Identity.IdentityRole<System.Guid>", b =>

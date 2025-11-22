@@ -1,0 +1,96 @@
+﻿@model WasteEstimateResult
+@{
+    ViewData["Title"] = "Food Waste Estimation";
+}
+
+<div class="container mt-5">
+
+    <!-- Page Header -->
+    <div class="text-center mb-5">
+        <h2 class="fw-bold text-white">🍽 Food Waste Estimation</h2>
+        <p class="text-white">Track your food waste and optimize your household consumption</p>
+    </div>
+
+    <!-- Stats Cards Row -->
+    <div class="row g-4">
+
+        <div class="col-md-4">
+            <div class="card waste-card text-center text-white">
+                <i class="bi bi-calendar-week mb-3"></i>
+                <h5 class="fw-semibold">Weekly Waste</h5>
+                <h2 class="fw-bold">$@Model.WeeklyWasteMoney</h2>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card waste-card text-center text-white">
+                <i class="bi bi-calendar2-month mb-3"></i>
+                <h5 class="fw-semibold">Monthly Waste</h5>
+                <h2 class="fw-bold">$@Model.MonthlyWasteMoney</h2>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card waste-card text-center text-white">
+                <i class="bi bi-people mb-3"></i>
+                <h5 class="fw-semibold">Community Average</h5>
+                <h2 class="fw-bold">$@Model.CommunityAverage</h2>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Status Message -->
+    <div class="card shadow-lg border-0 rounded-4 p-4 mt-5 bg-dark text-white">
+        <h5 class="fw-semibold">Status</h5>
+        <hr class="border-secondary" />
+        <p class="mb-0 fs-5">@Model.StatusMessage</p>
+    </div>
+
+</div>
+
+<style>
+    body {
+        background-color: #121212; /* Dark background */
+    }
+
+    .waste-card {
+        border-radius: 20px;
+        padding: 2rem 1rem;
+        box-shadow: 0 12px 30px rgba(0,0,0,0.6);
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+        background: linear-gradient(145deg, #0f0c29 , #302b63 ,#24243e);
+        background-size: 400% 400%;
+        animation: gradientBG 8s ease infinite;
+    }
+
+        .waste-card i {
+            font-size: 50px;
+            color: #fff;
+        }
+
+        .waste-card:hover {
+            transform: translateY(-10px) scale(1.05);
+            box-shadow: 0 25px 60px rgba(0,0,0,0.7);
+        }
+
+    
+
+        .waste-card h5 {
+            margin-top: 15px;
+            font-size: 1.2rem;
+        }
+
+        .waste-card h2 {
+            margin-top: 10px;
+            font-size: 2rem;
+        }
+
+    .text-secondary {
+        color: #9ca3af !important;
+    }
+
+    hr.border-secondary {
+        border-color: #6b7280;
+    }
+</style>

@@ -1,0 +1,46 @@
+﻿@model List<ExpirationRiskResult>
+@{
+    ViewData["Title"] = "Expiry Risk";
+}
+
+<h2>Expiration Risk</h2>
+
+<p class="text-white">Items that are at risk of expiring soon. Please consume or preserve these first.</p>
+
+<div class="row">
+    @foreach (var r in Model)
+    {
+        var badgeClass = r.Level == "High" ? "bg-danger" : r.Level == "Medium" ? "bg-warning text-dark" : "bg-success";
+        <div class="col-md-6 mb-3">
+            <div class="card shadow-sm">
+                <div class="card-body">
+                    <div class="d-flex justify-content-between">
+                        <h5 class="card-title text-black">@r.FoodItem</h5>
+                        <span class="badge @badgeClass p-2 ">@r.Level</span>
+                    </div>
+                    <p class="mb-1 text-black"><strong>Days to expiry:</strong> @r.DaysToExpiry</p>
+                    <p class="mb-1 text-black"><strong>Quantity:</strong> @r.Quantity</p>
+                    <p class="mb-1 text-black"><strong>Risk score:</strong> @r.Score / 100</p>
+                    <p class="mb-1 text-black">
+                        <strong>Reasons:</strong>
+                        @if (r.Reasons.Any())
+                        {
+                            @string.Join(", ", r.Reasons)
+                        }
+                        else
+                        {
+                            <span>—</span>
+                        }
+                    </p>
+                    <div class="mt-2">
+                        <a asp-controller="Inventory" asp-action="Index" class="btn btn-outline-primary btn-sm">View Inventory</a>
+                        @if (r.Level == "High")
+                        {
+                            <button class="btn btn-warning btn-sm ms-2">Mark as Consume Soon</button>
+                        }
+                    </div>
+                </div>
+            </div>
+        </div>
+    }
+</div>

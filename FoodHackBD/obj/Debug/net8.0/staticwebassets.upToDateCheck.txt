@@ -59,5 +59,12 @@ wwwroot\lib\jquery\dist\jquery.min.js
 wwwroot\lib\jquery\dist\jquery.min.map
 wwwroot\lib\jquery\LICENSE.txt
 wwwroot\uploads\12nov.jpg
+wwwroot\uploads\13 nov.jpg
+wwwroot\uploads\franz-michael-schneeberger-CC21N1Rf0IA-unsplash.jpg
 wwwroot\uploads\image.png
+wwwroot\uploads\jake-johnson-ipDm1ht0Pxg-unsplash.jpg
+wwwroot\uploads\kate-ibragimova-mA8MEd0esZ4-unsplash.jpg
+wwwroot\uploads\omor (1).docx
 wwwroot\uploads\omor.docx
+wwwroot\uploads\peter-emery-vTZfjwKZlZQ-unsplash.jpg
+wwwroot\uploads\thomas-bennie-lxziZx-TfSo-unsplash.jpg

@@ -9,14 +9,17 @@ public class DashboardController : Controller
 {
     private readonly AppDbContext _context;
     private readonly UserManager<ApplicationUser> _userManager;
+    private readonly ExpirationRiskService _riskService;
 
-    public DashboardController(AppDbContext context, UserManager<ApplicationUser> userManager)
+    public DashboardController(AppDbContext context, UserManager<ApplicationUser> userManager, ExpirationRiskService riskService)
     {
         _context = context;
         _userManager = userManager;
+        _riskService = riskService;
     }
 
-    public async Task<IActionResult> Index()
+
+    public async Task<IActionResult> Index(List<HighRiskItem> highriskItem)
     {
         var user = await _userManager.GetUserAsync(User);
 
@@ -45,6 +48,24 @@ public class DashboardController : Controller
                             .Take(5)
                             .ToListAsync();
 
+        // 7 din er moddhe expiry hobe
+        var highRiskItems = await _context.Inventories
+                                .Where(i => i.UserId == user.Id)
+                                .Where(i => EF.Functions.DateDiffDay(DateTime.UtcNow, i.ExpiryDate) <= 7)
+                                .Select(i => new HighRiskItem
+                                {
+                                    FoodItem = i.FoodItem,
+                                    DaysToExpiry = EF.Functions.DateDiffDay(DateTime.UtcNow, i.ExpiryDate)
+                                })
+                                .ToListAsync();
+
+
+        // inside DashboardController.Index
+        var risks = await _riskService.ComputeUserRisksAsync(user.Id);
+        var high = risks.Where(r => r.Level == "High").ToList();
+        // pass into DashboardViewModel.RecentHighRisk or RecentExpiries
+
+
         // Pass all to view
         var model = new DashboardViewModel
         {
@@ -52,7 +73,8 @@ public class DashboardController : Controller
             InventoryCount = inventoryCount,
             Recommendations = recommendations,
             RecentUploads = recentUploads,
-            UserProfile = user
+            UserProfile = user,
+            RecentHighRisk = highriskItem
         };
 
         return View(model);

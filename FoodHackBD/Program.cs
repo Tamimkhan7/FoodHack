@@ -19,6 +19,11 @@ builder.Services.AddIdentity<ApplicationUser, IdentityRole<Guid>>(options =>
 .AddEntityFrameworkStores<AppDbContext>()
 .AddDefaultTokenProviders();
 
+builder.Services.AddScoped<ExpirationRiskService>();
+builder.Services.AddScoped<WasteEstimationService>();
+
+
+
 // Add services to the container.
 builder.Services.AddControllersWithViews();
 
@@ -32,6 +37,19 @@ if (!app.Environment.IsDevelopment())
     app.UseHsts();
 }
 
+// Seed data after app starts
+using (var scope = app.Services.CreateScope())
+{
+    var context = scope.ServiceProvider.GetRequiredService<AppDbContext>();
+    var userManager = scope.ServiceProvider.GetRequiredService<UserManager<ApplicationUser>>();
+
+    // Example: specific user
+    var user = await userManager.FindByIdAsync("53DC6E8A-24B6-41A9-E08E-08DE28B6B058");
+    if (user != null)
+    {
+        await InventorySeeder.SeedAsync(context, user.Id);
+    }
+}
 app.UseHttpsRedirection();
 app.UseStaticFiles();
 

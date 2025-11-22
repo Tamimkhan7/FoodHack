@@ -1,0 +1,122 @@
+﻿@model SDGImpactScoreViewModel
+@{
+    ViewData["Title"] = "SDG Impact Score";
+}
+
+<div class="container mt-5">
+
+    <!-- Page Header -->
+    <div class="text-center mb-5">
+        <h2 class="fw-bold text-white">🌱 SDG Impact Score</h2>
+        <p class="text-white">Track your sustainability and food habits impact</p>
+    </div>
+
+    <!-- Score Card -->
+    <div class="row g-4">
+
+        <div class="col-md-12">
+            <div class="card sdg-card shadow-lg p-4 text-white">
+                <h4 class="fw-bold text-center mb-3">
+                    Your Overall Score: <span class="score-highlight">@Model.FinalScore / 100</span>
+                </h4>
+                <hr class="border-light" />
+
+                <div class="row text-center mt-3">
+                    <div class="col-md-4 mb-3">
+                        <div class="mini-card p-3 rounded-4">
+                            <h6>Waste Score</h6>
+                            <h3>@Model.WasteScore / 40</h3>
+                        </div>
+                    </div>
+                    <div class="col-md-4 mb-3">
+                        <div class="mini-card p-3 rounded-4">
+                            <h6>Healthy Eating Score</h6>
+                            <h3>@Model.HealthyScore / 30</h3>
+                        </div>
+                    </div>
+                    <div class="col-md-4 mb-3">
+                        <div class="mini-card p-3 rounded-4">
+                            <h6>Nutrient Balance Score</h6>
+                            <h3>@Model.NutrientScore / 30</h3>
+                        </div>
+                    </div>
+                </div>
+
+                <hr class="border-light mt-4" />
+
+                <div class="details mt-3">
+                    <h5 class="fw-semibold mb-3">Details</h5>
+                    <p>Last Month Waste: <strong>$@Model.PreviousWaste</strong></p>
+                    <p>Current Month Waste: <strong>$@Model.CurrentWaste</strong></p>
+                    <p>Healthy Foods Logged: <strong>@Model.TotalHealthyItems / @Model.TotalLoggedItems</strong></p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+</div>
+
+<style>
+    body {
+        background-color: #121212; /* Dark background */
+    }
+
+    .sdg-card {
+        border-radius: 20px;
+        background: linear-gradient(145deg, #10b981, #3b82f6, #6366f1);
+        background-size: 400% 400%;
+        animation: gradientBG 8s ease infinite;
+        box-shadow: 0 15px 40px rgba(0,0,0,0.6);
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+        .sdg-card:hover {
+            transform: translateY(-10px) scale(1.02);
+            box-shadow: 0 25px 60px rgba(0,0,0,0.7);
+        }
+
+  
+
+    }
+
+    .score-highlight {
+        font-size: 2rem;
+        color: #fcd34d; /* gold highlight */
+    }
+
+    .mini-card {
+        background: rgba(255, 255, 255, 0.1);
+        box-shadow: 0 8px 25px rgba(0,0,0,0.5);
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+        .mini-card:hover {
+            transform: translateY(-5px) scale(1.05);
+            box-shadow: 0 15px 35px rgba(0,0,0,0.6);
+        }
+
+        .mini-card h6 {
+            font-size: 1rem;
+            color: #f3f4f6;
+        }
+
+        .mini-card h3 {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #fcd34d;
+        }
+
+    .details p {
+        font-size: 1.1rem;
+        color: #e5e7eb;
+    }
+
+    .text-secondary {
+        color: #9ca3af !important;
+    }
+
+    hr.border-light {
+        border-color: rgba(255,255,255,0.3);
+    }
+</style>

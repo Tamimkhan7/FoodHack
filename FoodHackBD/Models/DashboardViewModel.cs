@@ -9,6 +9,8 @@
         // Recent uploads (optional)
         public List<Upload> RecentUploads { get; set; } = new List<Upload>();
         public ApplicationUser UserProfile { get; set; }
+        public List<HighRiskItem> RecentHighRisk { get; set; } = new();
+
     }
 
 }

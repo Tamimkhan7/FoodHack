@@ -4186,11 +4186,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\Tamim\\FoodHack_dotNet\\FoodHackBD\\FoodHackBD.csproj",
+      "projectUniqueName": "C:\\Users\\Tamim\\FoodHack\\FoodHackBD\\FoodHackBD.csproj",
       "projectName": "FoodHackBD",
-      "projectPath": "C:\\Users\\Tamim\\FoodHack_dotNet\\FoodHackBD\\FoodHackBD.csproj",
+      "projectPath": "C:\\Users\\Tamim\\FoodHack\\FoodHackBD\\FoodHackBD.csproj",
       "packagesPath": "C:\\Users\\Tamim\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\Tamim\\FoodHack_dotNet\\FoodHackBD\\obj\\",
+      "outputPath": "C:\\Users\\Tamim\\FoodHack\\FoodHackBD\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

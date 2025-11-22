@@ -14,24 +14,24 @@
                 <div class="card-body">
                     <form method="post">
                         <div class="mb-3">
-                            <label asp-for="ItemName" class="form-label">Item Name</label>
+                            <label asp-for="ItemName" class="form-label text-black">Item Name</label>
                             <input asp-for="ItemName" class="form-control" />
                         </div>
                         <div class="mb-3">
-                            <label asp-for="Category" class="form-label">Category</label>
+                            <label asp-for="Category" class="form-label text-black">Category</label>
                             <input asp-for="Category" class="form-control" />
                         </div>
                         <div class="mb-3">
-                            <label asp-for="Quantity" class="form-label">Quantity</label>
+                            <label asp-for="Quantity" class="form-label text-black">Quantity</label>
                             <input asp-for="Quantity" class="form-control" />
                         </div>
                         <div class="mb-3">
-                            <label asp-for="LogDate" class="form-label">Log Date</label>
+                            <label asp-for="LogDate" class="form-label text-black">Log Date</label>
                             <input asp-for="LogDate" type="date" class="form-control" />
                         </div>
 
                         <div class="mb-3">
-                            <label class="form-label">Attach Uploaded File (Optional)</label>
+                            <label class="form-label text-black">Attach Uploaded File (Optional)</label>
                             <select class="form-select" asp-for="UploadId">
                                 <option value="">-- None --</option>
                                 @foreach (var file in ViewBag.Uploads as List<Upload>)

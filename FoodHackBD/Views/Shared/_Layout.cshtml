@@ -8,9 +8,9 @@
     <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
     <link rel="stylesheet" href="~/FoodHackBD.styles.css" asp-append-version="true" />
     <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
-
+    <script src="https://code.jquery.com/jquery-3.7.0.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
     <style>
-
         html, body {
             height: 100%;
             margin: 0;
@@ -19,34 +19,65 @@
         body {
             display: flex;
             flex-direction: column;
+            background: url('https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?auto=format&fit=crop&w=1600&q=80') no-repeat center center fixed;
+            background-size: cover;
+            color: #f3f4f6; /* soft white text for contrast */
         }
 
+            body::before {
+                content: '';
+                position: fixed;
+                top: 0;
+                left: 0;
+                width: 100%;
+                height: 100%;
+                background: rgba(0,0,0,0.25); /* subtle dark overlay */
+                z-index: -1;
+            }
+
         main {
-            flex: 1 0 auto; 
+            flex: 1 0 auto;
         }
 
         footer {
-            flex-shrink: 0; 
+            flex-shrink: 0;
         }
 
+        /* Navbar height & padding */
         .navbar {
-            background: linear-gradient(90deg, #4e54c8, #8f94fb);
+            background: linear-gradient(90deg, #1f2937, #374151);
+            box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+            padding-top: 2rem; /* default 0.5rem chilo */
+            padding-bottom: 1rem;
+            min-height: 70px; /* ektu mota */
         }
 
+        /* Navbar brand & links */
         .navbar-brand {
+            color: #ffffff !important; /* brand text white */
+            font-size: 1.8rem; /* slightly bigger */
             font-weight: 700;
-            color: #fff !important;
-            font-size: 1.5rem;
         }
 
         .navbar-nav .nav-link {
-            color: #ffffffcc !important;
+            color: #ffffff !important; /* menu links white */
+            font-size: 1.1rem; /* slightly bigger */
             font-weight: 500;
+            padding-left: 1rem;
+            padding-right: 1rem;
             transition: 0.3s;
         }
 
             .navbar-nav .nav-link:hover {
-                color: #ffeb3b !important;
+                color: #fbbf24 !important; /* subtle gold on hover */
+                text-decoration: none;
+            }
+
+        
+
+
+            .navbar-nav .nav-link:hover {
+                color: #fbbf24 !important; /* subtle gold highlight */
                 text-decoration: none;
             }
 
@@ -58,18 +89,39 @@
             background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='rgba%28255, 255, 255, 0.9%29' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
         }
 
-        .dropdown-menu a.dropdown-item:hover {
-            background-color: #4e54c8;
-            color: #fff !important;
+        .dropdown-menu {
+            background-color: #1f2937; /* dark menu */
         }
 
+            .dropdown-menu a.dropdown-item {
+                color: #f3f4f6;
+            }
+
+                .dropdown-menu a.dropdown-item:hover {
+                    background-color: #374151;
+                    color: #fbbf24 !important;
+                }
+
+        footer {
+            background: rgba(31, 41, 55, 0.95);
+            color: #f3f4f6;
+        }
+
+            footer a {
+                color: #fbbf24;
+                transition: 0.3s;
+            }
+
+                footer a:hover {
+                    color: #fff;
+                }
+
         body {
-            padding-top: 70px; 
+            padding-top: 70px; /* navbar offset */
         }
     </style>
 </head>
 <body>
-
 
     <header>
         <nav class="navbar navbar-expand-lg fixed-top shadow-sm">
@@ -84,9 +136,7 @@
 
                 <div class="collapse navbar-collapse" id="mainNavbar">
                     <ul class="navbar-nav me-auto mb-2 mb-lg-0">
-                        <li class="nav-item">
-                            <a class="nav-link" asp-area="" asp-controller="Home" asp-action="Index">Home</a>
-                        </li>
+                        <li class="nav-item"><a class="nav-link" asp-area="" asp-controller="Home" asp-action="Index">Home</a></li>
                         <li class="nav-item dropdown">
                             <a class="nav-link dropdown-toggle" href="#" id="featuresDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
                                 Features
@@ -98,20 +148,18 @@
                                 <li><a class="dropdown-item" asp-controller="Upload" asp-action="Index">Uploads</a></li>
                             </ul>
                         </li>
-                        <li class="nav-item">
-                            <a class="nav-link" asp-controller="FoodItem" asp-action="Index">Food Items</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" asp-controller="Resource" asp-action="Index">Resources</a>
-                        </li>
+                        <li class="nav-item"><a class="nav-link" asp-controller="FoodItem" asp-action="Index">Food Items</a></li>
+                        <li class="nav-item"><a class="nav-link" asp-controller="Expiration" asp-action="Index">Expiry list</a></li>
+                        <li class="nav-item"><a class="nav-link" asp-controller="Waste" asp-action="Index">Waste Estimation</a></li>
+                        <li class="nav-item"><a class="nav-link" asp-controller="SDG" asp-action="Index">SDG Score</a></li>
+                        <li class="nav-item"><a class="nav-link" asp-controller="ConsumptionPattern" asp-action="Index">Consumption Pattern</a></li>
+                        <li class="nav-item"><a class="nav-link" asp-controller="Resource" asp-action="Index">Resources</a></li>
                     </ul>
 
                     <ul class="navbar-nav mb-2 mb-lg-0">
                         @if (User.Identity.IsAuthenticated)
                         {
-                            <li class="nav-item">
-                                <a class="nav-link" asp-controller="Account" asp-action="Profile">Profile</a>
-                            </li>
+                            <li class="nav-item"><a class="nav-link" asp-controller="Account" asp-action="Profile">Profile</a></li>
                             <li class="nav-item">
                                 <form method="post" asp-controller="Account" asp-action="Logout" class="d-inline">
                                     <button type="submit" class="btn btn-link nav-link">Logout</button>
@@ -120,12 +168,8 @@
                         }
                         else
                         {
-                            <li class="nav-item">
-                                <a class="nav-link" asp-controller="Account" asp-action="Login">Login</a>
-                            </li>
-                            <li class="nav-item">
-                                <a class="nav-link" asp-controller="Account" asp-action="Register">Register</a>
-                            </li>
+                            <li class="nav-item"><a class="nav-link" asp-controller="Account" asp-action="Login">Login</a></li>
+                            <li class="nav-item"><a class="nav-link" asp-controller="Account" asp-action="Register">Register</a></li>
                         }
                     </ul>
                 </div>
@@ -137,19 +181,18 @@
         @RenderBody()
     </main>
 
-
-    <footer class="bg-dark text-white pt-4 pb-3 text-center mt-auto">
+    <footer class="pt-5 mt-5 pb-3 text-center ">
         <div class="container">
             <div class="mb-3">
-                <a href="#" class="text-white mx-2 fs-4"><i class="bi bi-facebook"></i></a>
-                <a href="#" class="text-white mx-2 fs-4"><i class="bi bi-instagram"></i></a>
-                <a href="#" class="text-white mx-2 fs-4"><i class="bi bi-github"></i></a>
-                <a href="#" class="text-white mx-2 fs-4"><i class="bi bi-twitter"></i></a>
-                <a href="#" class="text-white mx-2 fs-4"><i class="bi bi-globe"></i></a>
+                <a href="#" class="mx-2 fs-4"><i class="bi bi-facebook"></i></a>
+                <a href="#" class="mx-2 fs-4"><i class="bi bi-instagram"></i></a>
+                <a href="#" class="mx-2 fs-4"><i class="bi bi-github"></i></a>
+                <a href="#" class="mx-2 fs-4"><i class="bi bi-twitter"></i></a>
+                <a href="#" class="mx-2 fs-4"><i class="bi bi-globe"></i></a>
             </div>
             <div class="small">
                 © @DateTime.Now.Year <strong>FoodHackBD</strong> — All Rights Reserved. |
-                <a href="#" class="text-decoration-none text-warning fw-bold">Terms & Conditions</a>
+                <a href="#" class="fw-bold">Terms & Conditions</a>
             </div>
         </div>
     </footer>

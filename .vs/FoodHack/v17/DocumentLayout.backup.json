@@ -1,7 +1,139 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\Tamim\\FoodHack_dotNet\\",
-  "Documents": [],
+  "WorkspaceRootPath": "C:\\Users\\Tamim\\FoodHack\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A19AC9CF-91E4-4ECA-8C0A-F04911C92A2D}|FoodHackBD\\FoodHackBD.csproj|c:\\users\\tamim\\foodhack\\foodhackbd\\controllers\\sdgcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A19AC9CF-91E4-4ECA-8C0A-F04911C92A2D}|FoodHackBD\\FoodHackBD.csproj|solutionrelative:foodhackbd\\controllers\\sdgcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A19AC9CF-91E4-4ECA-8C0A-F04911C92A2D}|FoodHackBD\\FoodHackBD.csproj|c:\\users\\tamim\\foodhack\\foodhackbd\\views\\consumptionpattern\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A19AC9CF-91E4-4ECA-8C0A-F04911C92A2D}|FoodHackBD\\FoodHackBD.csproj|solutionrelative:foodhackbd\\views\\consumptionpattern\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A19AC9CF-91E4-4ECA-8C0A-F04911C92A2D}|FoodHackBD\\FoodHackBD.csproj|c:\\users\\tamim\\foodhack\\foodhackbd\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A19AC9CF-91E4-4ECA-8C0A-F04911C92A2D}|FoodHackBD\\FoodHackBD.csproj|solutionrelative:foodhackbd\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A19AC9CF-91E4-4ECA-8C0A-F04911C92A2D}|FoodHackBD\\FoodHackBD.csproj|c:\\users\\tamim\\foodhack\\foodhackbd\\views\\upload\\add.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A19AC9CF-91E4-4ECA-8C0A-F04911C92A2D}|FoodHackBD\\FoodHackBD.csproj|solutionrelative:foodhackbd\\views\\upload\\add.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A19AC9CF-91E4-4ECA-8C0A-F04911C92A2D}|FoodHackBD\\FoodHackBD.csproj|c:\\users\\tamim\\foodhack\\foodhackbd\\views\\upload\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A19AC9CF-91E4-4ECA-8C0A-F04911C92A2D}|FoodHackBD\\FoodHackBD.csproj|solutionrelative:foodhackbd\\views\\upload\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A19AC9CF-91E4-4ECA-8C0A-F04911C92A2D}|FoodHackBD\\FoodHackBD.csproj|c:\\users\\tamim\\foodhack\\foodhackbd\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A19AC9CF-91E4-4ECA-8C0A-F04911C92A2D}|FoodHackBD\\FoodHackBD.csproj|solutionrelative:foodhackbd\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A19AC9CF-91E4-4ECA-8C0A-F04911C92A2D}|FoodHackBD\\FoodHackBD.csproj|c:\\users\\tamim\\foodhack\\foodhackbd\\views\\foodlogs\\addfoodlog.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A19AC9CF-91E4-4ECA-8C0A-F04911C92A2D}|FoodHackBD\\FoodHackBD.csproj|solutionrelative:foodhackbd\\views\\foodlogs\\addfoodlog.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A19AC9CF-91E4-4ECA-8C0A-F04911C92A2D}|FoodHackBD\\FoodHackBD.csproj|c:\\users\\tamim\\foodhack\\foodhackbd\\views\\foodlogs\\editfoodlog.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A19AC9CF-91E4-4ECA-8C0A-F04911C92A2D}|FoodHackBD\\FoodHackBD.csproj|solutionrelative:foodhackbd\\views\\foodlogs\\editfoodlog.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A19AC9CF-91E4-4ECA-8C0A-F04911C92A2D}|FoodHackBD\\FoodHackBD.csproj|c:\\users\\tamim\\foodhack\\foodhackbd\\views\\inventory\\addinventory.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A19AC9CF-91E4-4ECA-8C0A-F04911C92A2D}|FoodHackBD\\FoodHackBD.csproj|solutionrelative:foodhackbd\\views\\inventory\\addinventory.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A19AC9CF-91E4-4ECA-8C0A-F04911C92A2D}|FoodHackBD\\FoodHackBD.csproj|c:\\users\\tamim\\foodhack\\foodhackbd\\views\\inventory\\editinventory.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A19AC9CF-91E4-4ECA-8C0A-F04911C92A2D}|FoodHackBD\\FoodHackBD.csproj|solutionrelative:foodhackbd\\views\\inventory\\editinventory.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A19AC9CF-91E4-4ECA-8C0A-F04911C92A2D}|FoodHackBD\\FoodHackBD.csproj|c:\\users\\tamim\\foodhack\\foodhackbd\\views\\waste\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A19AC9CF-91E4-4ECA-8C0A-F04911C92A2D}|FoodHackBD\\FoodHackBD.csproj|solutionrelative:foodhackbd\\views\\waste\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A19AC9CF-91E4-4ECA-8C0A-F04911C92A2D}|FoodHackBD\\FoodHackBD.csproj|c:\\users\\tamim\\foodhack\\foodhackbd\\views\\account\\profile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A19AC9CF-91E4-4ECA-8C0A-F04911C92A2D}|FoodHackBD\\FoodHackBD.csproj|solutionrelative:foodhackbd\\views\\account\\profile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A19AC9CF-91E4-4ECA-8C0A-F04911C92A2D}|FoodHackBD\\FoodHackBD.csproj|c:\\users\\tamim\\foodhack\\foodhackbd\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A19AC9CF-91E4-4ECA-8C0A-F04911C92A2D}|FoodHackBD\\FoodHackBD.csproj|solutionrelative:foodhackbd\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A19AC9CF-91E4-4ECA-8C0A-F04911C92A2D}|FoodHackBD\\FoodHackBD.csproj|c:\\users\\tamim\\foodhack\\foodhackbd\\views\\sdg\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A19AC9CF-91E4-4ECA-8C0A-F04911C92A2D}|FoodHackBD\\FoodHackBD.csproj|solutionrelative:foodhackbd\\views\\sdg\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A19AC9CF-91E4-4ECA-8C0A-F04911C92A2D}|FoodHackBD\\FoodHackBD.csproj|c:\\users\\tamim\\foodhack\\foodhackbd\\views\\inventory\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A19AC9CF-91E4-4ECA-8C0A-F04911C92A2D}|FoodHackBD\\FoodHackBD.csproj|solutionrelative:foodhackbd\\views\\inventory\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A19AC9CF-91E4-4ECA-8C0A-F04911C92A2D}|FoodHackBD\\FoodHackBD.csproj|c:\\users\\tamim\\foodhack\\foodhackbd\\views\\expiration\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A19AC9CF-91E4-4ECA-8C0A-F04911C92A2D}|FoodHackBD\\FoodHackBD.csproj|solutionrelative:foodhackbd\\views\\expiration\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A19AC9CF-91E4-4ECA-8C0A-F04911C92A2D}|FoodHackBD\\FoodHackBD.csproj|c:\\users\\tamim\\foodhack\\foodhackbd\\views\\fooditem\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A19AC9CF-91E4-4ECA-8C0A-F04911C92A2D}|FoodHackBD\\FoodHackBD.csproj|solutionrelative:foodhackbd\\views\\fooditem\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A19AC9CF-91E4-4ECA-8C0A-F04911C92A2D}|FoodHackBD\\FoodHackBD.csproj|c:\\users\\tamim\\foodhack\\foodhackbd\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A19AC9CF-91E4-4ECA-8C0A-F04911C92A2D}|FoodHackBD\\FoodHackBD.csproj|solutionrelative:foodhackbd\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A19AC9CF-91E4-4ECA-8C0A-F04911C92A2D}|FoodHackBD\\FoodHackBD.csproj|c:\\users\\tamim\\foodhack\\foodhackbd\\controllers\\consumptionpatterncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A19AC9CF-91E4-4ECA-8C0A-F04911C92A2D}|FoodHackBD\\FoodHackBD.csproj|solutionrelative:foodhackbd\\controllers\\consumptionpatterncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A19AC9CF-91E4-4ECA-8C0A-F04911C92A2D}|FoodHackBD\\FoodHackBD.csproj|c:\\users\\tamim\\foodhack\\foodhackbd\\models\\inventory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A19AC9CF-91E4-4ECA-8C0A-F04911C92A2D}|FoodHackBD\\FoodHackBD.csproj|solutionrelative:foodhackbd\\models\\inventory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A19AC9CF-91E4-4ECA-8C0A-F04911C92A2D}|FoodHackBD\\FoodHackBD.csproj|c:\\users\\tamim\\foodhack\\foodhackbd\\models\\foodlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A19AC9CF-91E4-4ECA-8C0A-F04911C92A2D}|FoodHackBD\\FoodHackBD.csproj|solutionrelative:foodhackbd\\models\\foodlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A19AC9CF-91E4-4ECA-8C0A-F04911C92A2D}|FoodHackBD\\FoodHackBD.csproj|c:\\users\\tamim\\foodhack\\foodhackbd\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A19AC9CF-91E4-4ECA-8C0A-F04911C92A2D}|FoodHackBD\\FoodHackBD.csproj|solutionrelative:foodhackbd\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\dotnet\\sdk\\9.0.300\\Sdks\\Microsoft.NET.Sdk.StaticWebAssets\\targets\\Microsoft.NET.Sdk.StaticWebAssets.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A19AC9CF-91E4-4ECA-8C0A-F04911C92A2D}|FoodHackBD\\FoodHackBD.csproj|c:\\users\\tamim\\foodhack\\foodhackbd\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A19AC9CF-91E4-4ECA-8C0A-F04911C92A2D}|FoodHackBD\\FoodHackBD.csproj|solutionrelative:foodhackbd\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A19AC9CF-91E4-4ECA-8C0A-F04911C92A2D}|FoodHackBD\\FoodHackBD.csproj|c:\\users\\tamim\\foodhack\\foodhackbd\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A19AC9CF-91E4-4ECA-8C0A-F04911C92A2D}|FoodHackBD\\FoodHackBD.csproj|solutionrelative:foodhackbd\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A19AC9CF-91E4-4ECA-8C0A-F04911C92A2D}|FoodHackBD\\FoodHackBD.csproj|c:\\users\\tamim\\foodhack\\foodhackbd\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A19AC9CF-91E4-4ECA-8C0A-F04911C92A2D}|FoodHackBD\\FoodHackBD.csproj|solutionrelative:foodhackbd\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A19AC9CF-91E4-4ECA-8C0A-F04911C92A2D}|FoodHackBD\\FoodHackBD.csproj|c:\\users\\tamim\\foodhack\\foodhackbd\\models\\sdgimpactscoreviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A19AC9CF-91E4-4ECA-8C0A-F04911C92A2D}|FoodHackBD\\FoodHackBD.csproj|solutionrelative:foodhackbd\\models\\sdgimpactscoreviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A19AC9CF-91E4-4ECA-8C0A-F04911C92A2D}|FoodHackBD\\FoodHackBD.csproj|c:\\users\\tamim\\foodhack\\foodhackbd\\models\\fooditem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A19AC9CF-91E4-4ECA-8C0A-F04911C92A2D}|FoodHackBD\\FoodHackBD.csproj|solutionrelative:foodhackbd\\models\\fooditem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A19AC9CF-91E4-4ECA-8C0A-F04911C92A2D}|FoodHackBD\\FoodHackBD.csproj|c:\\users\\tamim\\foodhack\\foodhackbd\\controllers\\wastecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A19AC9CF-91E4-4ECA-8C0A-F04911C92A2D}|FoodHackBD\\FoodHackBD.csproj|solutionrelative:foodhackbd\\controllers\\wastecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A19AC9CF-91E4-4ECA-8C0A-F04911C92A2D}|FoodHackBD\\FoodHackBD.csproj|c:\\users\\tamim\\foodhack\\foodhackbd\\services\\wasteestimationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A19AC9CF-91E4-4ECA-8C0A-F04911C92A2D}|FoodHackBD\\FoodHackBD.csproj|solutionrelative:foodhackbd\\services\\wasteestimationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A19AC9CF-91E4-4ECA-8C0A-F04911C92A2D}|FoodHackBD\\FoodHackBD.csproj|c:\\users\\tamim\\foodhack\\foodhackbd\\models\\wasteestimateresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A19AC9CF-91E4-4ECA-8C0A-F04911C92A2D}|FoodHackBD\\FoodHackBD.csproj|solutionrelative:foodhackbd\\models\\wasteestimateresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A19AC9CF-91E4-4ECA-8C0A-F04911C92A2D}|FoodHackBD\\FoodHackBD.csproj|c:\\users\\tamim\\foodhack\\foodhackbd\\models\\resource.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A19AC9CF-91E4-4ECA-8C0A-F04911C92A2D}|FoodHackBD\\FoodHackBD.csproj|solutionrelative:foodhackbd\\models\\resource.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A19AC9CF-91E4-4ECA-8C0A-F04911C92A2D}|FoodHackBD\\FoodHackBD.csproj|c:\\users\\tamim\\foodhack\\foodhackbd\\services\\expirationriskservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A19AC9CF-91E4-4ECA-8C0A-F04911C92A2D}|FoodHackBD\\FoodHackBD.csproj|solutionrelative:foodhackbd\\services\\expirationriskservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 1,
@@ -9,11 +141,409 @@
       "DocumentGroups": [
         {
           "DockedHeight": 200,
-          "SelectedChildIndex": -1,
+          "SelectedChildIndex": 23,
           "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Tamim\\FoodHack\\FoodHackBD\\Views\\Expiration\\Index.cshtml",
+              "RelativeDocumentMoniker": "FoodHackBD\\Views\\Expiration\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Tamim\\FoodHack\\FoodHackBD\\Views\\Expiration\\Index.cshtml",
+              "RelativeToolTip": "FoodHackBD\\Views\\Expiration\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-21T06:49:35.411Z",
+              "IsPinned": true
+            },
             {
               "$type": "Bookmark",
               "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Add.cshtml",
+              "DocumentMoniker": "C:\\Users\\Tamim\\FoodHack\\FoodHackBD\\Views\\Upload\\Add.cshtml",
+              "RelativeDocumentMoniker": "FoodHackBD\\Views\\Upload\\Add.cshtml",
+              "ToolTip": "C:\\Users\\Tamim\\FoodHack\\FoodHackBD\\Views\\Upload\\Add.cshtml",
+              "RelativeToolTip": "FoodHackBD\\Views\\Upload\\Add.cshtml",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-21T11:40:37.573Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Tamim\\FoodHack\\FoodHackBD\\Views\\Upload\\Index.cshtml",
+              "RelativeDocumentMoniker": "FoodHackBD\\Views\\Upload\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Tamim\\FoodHack\\FoodHackBD\\Views\\Upload\\Index.cshtml",
+              "RelativeToolTip": "FoodHackBD\\Views\\Upload\\Index.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA0AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-21T11:40:23.285Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AddFoodLog.cshtml",
+              "DocumentMoniker": "C:\\Users\\Tamim\\FoodHack\\FoodHackBD\\Views\\FoodLogs\\AddFoodLog.cshtml",
+              "RelativeDocumentMoniker": "FoodHackBD\\Views\\FoodLogs\\AddFoodLog.cshtml",
+              "ToolTip": "C:\\Users\\Tamim\\FoodHack\\FoodHackBD\\Views\\FoodLogs\\AddFoodLog.cshtml",
+              "RelativeToolTip": "FoodHackBD\\Views\\FoodLogs\\AddFoodLog.cshtml",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAACEAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-21T11:38:13.027Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "EditFoodLog.cshtml",
+              "DocumentMoniker": "C:\\Users\\Tamim\\FoodHack\\FoodHackBD\\Views\\FoodLogs\\EditFoodLog.cshtml",
+              "RelativeDocumentMoniker": "FoodHackBD\\Views\\FoodLogs\\EditFoodLog.cshtml",
+              "ToolTip": "C:\\Users\\Tamim\\FoodHack\\FoodHackBD\\Views\\FoodLogs\\EditFoodLog.cshtml",
+              "RelativeToolTip": "FoodHackBD\\Views\\FoodLogs\\EditFoodLog.cshtml",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAACMAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-21T11:37:04.878Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AddInventory.cshtml",
+              "DocumentMoniker": "C:\\Users\\Tamim\\FoodHack\\FoodHackBD\\Views\\Inventory\\AddInventory.cshtml",
+              "RelativeDocumentMoniker": "FoodHackBD\\Views\\Inventory\\AddInventory.cshtml",
+              "ToolTip": "C:\\Users\\Tamim\\FoodHack\\FoodHackBD\\Views\\Inventory\\AddInventory.cshtml",
+              "RelativeToolTip": "FoodHackBD\\Views\\Inventory\\AddInventory.cshtml",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAADIAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-21T11:35:31.387Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "EditInventory.cshtml",
+              "DocumentMoniker": "C:\\Users\\Tamim\\FoodHack\\FoodHackBD\\Views\\Inventory\\EditInventory.cshtml",
+              "RelativeDocumentMoniker": "FoodHackBD\\Views\\Inventory\\EditInventory.cshtml",
+              "ToolTip": "C:\\Users\\Tamim\\FoodHack\\FoodHackBD\\Views\\Inventory\\EditInventory.cshtml",
+              "RelativeToolTip": "FoodHackBD\\Views\\Inventory\\EditInventory.cshtml",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAACcAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-21T11:33:11.825Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Profile.cshtml",
+              "DocumentMoniker": "C:\\Users\\Tamim\\FoodHack\\FoodHackBD\\Views\\Account\\Profile.cshtml",
+              "RelativeDocumentMoniker": "FoodHackBD\\Views\\Account\\Profile.cshtml",
+              "ToolTip": "C:\\Users\\Tamim\\FoodHack\\FoodHackBD\\Views\\Account\\Profile.cshtml",
+              "RelativeToolTip": "FoodHackBD\\Views\\Account\\Profile.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAE4AAABeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-21T11:26:05.679Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Tamim\\FoodHack\\FoodHackBD\\Views\\Inventory\\Index.cshtml",
+              "RelativeDocumentMoniker": "FoodHackBD\\Views\\Inventory\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Tamim\\FoodHack\\FoodHackBD\\Views\\Inventory\\Index.cshtml",
+              "RelativeToolTip": "FoodHackBD\\Views\\Inventory\\Index.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAACAAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-21T11:05:57.635Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Tamim\\FoodHack\\FoodHackBD\\Views\\FoodItem\\Index.cshtml",
+              "RelativeDocumentMoniker": "FoodHackBD\\Views\\FoodItem\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Tamim\\FoodHack\\FoodHackBD\\Views\\FoodItem\\Index.cshtml",
+              "RelativeToolTip": "FoodHackBD\\Views\\FoodItem\\Index.cshtml",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAAAwAAABjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-21T10:57:21.418Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Tamim\\FoodHack\\FoodHackBD\\Views\\Dashboard\\Index.cshtml",
+              "RelativeDocumentMoniker": "FoodHackBD\\Views\\Dashboard\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Tamim\\FoodHack\\FoodHackBD\\Views\\Dashboard\\Index.cshtml",
+              "RelativeToolTip": "FoodHackBD\\Views\\Dashboard\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-21T10:51:32.808Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Tamim\\FoodHack\\FoodHackBD\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "FoodHackBD\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Tamim\\FoodHack\\FoodHackBD\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "FoodHackBD\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAF4AAAAAAAAAAAAAAG8AAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-21T10:29:06.12Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Inventory.cs",
+              "DocumentMoniker": "C:\\Users\\Tamim\\FoodHack\\FoodHackBD\\Models\\Inventory.cs",
+              "RelativeDocumentMoniker": "FoodHackBD\\Models\\Inventory.cs",
+              "ToolTip": "C:\\Users\\Tamim\\FoodHack\\FoodHackBD\\Models\\Inventory.cs",
+              "RelativeToolTip": "FoodHackBD\\Models\\Inventory.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAgwB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T09:55:07.156Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Tamim\\FoodHack\\FoodHackBD\\Views\\ConsumptionPattern\\Index.cshtml",
+              "RelativeDocumentMoniker": "FoodHackBD\\Views\\ConsumptionPattern\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Tamim\\FoodHack\\FoodHackBD\\Views\\ConsumptionPattern\\Index.cshtml",
+              "RelativeToolTip": "FoodHackBD\\Views\\ConsumptionPattern\\Index.cshtml",
+              "ViewState": "AgIAAEkAAAAAAAAAAAAswFkAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-21T09:56:50.211Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ConsumptionPatternController.cs",
+              "DocumentMoniker": "C:\\Users\\Tamim\\FoodHack\\FoodHackBD\\Controllers\\ConsumptionPatternController.cs",
+              "RelativeDocumentMoniker": "FoodHackBD\\Controllers\\ConsumptionPatternController.cs",
+              "ToolTip": "C:\\Users\\Tamim\\FoodHack\\FoodHackBD\\Controllers\\ConsumptionPatternController.cs",
+              "RelativeToolTip": "FoodHackBD\\Controllers\\ConsumptionPatternController.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAowFIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T09:53:07.973Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "bootstrap.bundle.js.map",
+              "DocumentMoniker": "C:\\Users\\Tamim\\FoodHack\\FoodHackBD\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map",
+              "RelativeDocumentMoniker": "FoodHackBD\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map",
+              "ToolTip": "C:\\Users\\Tamim\\FoodHack\\FoodHackBD\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map",
+              "RelativeToolTip": "FoodHackBD\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAB1lgMAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-11-21T09:41:03.315Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "bootstrap.bundle.js",
+              "DocumentMoniker": "C:\\Users\\Tamim\\FoodHack\\FoodHackBD\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js",
+              "RelativeDocumentMoniker": "FoodHackBD\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js",
+              "ToolTip": "C:\\Users\\Tamim\\FoodHack\\FoodHackBD\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js",
+              "RelativeToolTip": "FoodHackBD\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js",
+              "ViewState": "AgIAAJsXAAAAAAAAAAAUwKYXAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-11-21T09:40:54.96Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\Tamim\\FoodHack\\FoodHackBD\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "FoodHackBD\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\Tamim\\FoodHack\\FoodHackBD\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "FoodHackBD\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T09:40:02.374Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Tamim\\FoodHack\\FoodHackBD\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "FoodHackBD\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\Tamim\\FoodHack\\FoodHackBD\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "FoodHackBD\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAwwAoAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T09:39:54.169Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Microsoft.NET.Sdk.StaticWebAssets.targets",
+              "DocumentMoniker": "C:\\Program Files\\dotnet\\sdk\\9.0.300\\Sdks\\Microsoft.NET.Sdk.StaticWebAssets\\targets\\Microsoft.NET.Sdk.StaticWebAssets.targets",
+              "RelativeDocumentMoniker": "..\\..\\..\\Program Files\\dotnet\\sdk\\9.0.300\\Sdks\\Microsoft.NET.Sdk.StaticWebAssets\\targets\\Microsoft.NET.Sdk.StaticWebAssets.targets",
+              "ToolTip": "C:\\Program Files\\dotnet\\sdk\\9.0.300\\Sdks\\Microsoft.NET.Sdk.StaticWebAssets\\targets\\Microsoft.NET.Sdk.StaticWebAssets.targets",
+              "RelativeToolTip": "..\\..\\..\\Program Files\\dotnet\\sdk\\9.0.300\\Sdks\\Microsoft.NET.Sdk.StaticWebAssets\\targets\\Microsoft.NET.Sdk.StaticWebAssets.targets",
+              "ViewState": "AgIAAJ8CAAAAAAAAAAAAwGYCAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2025-11-21T09:35:22.067Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "FoodLog.cs",
+              "DocumentMoniker": "C:\\Users\\Tamim\\FoodHack\\FoodHackBD\\Models\\FoodLog.cs",
+              "RelativeDocumentMoniker": "FoodHackBD\\Models\\FoodLog.cs",
+              "ToolTip": "C:\\Users\\Tamim\\FoodHack\\FoodHackBD\\Models\\FoodLog.cs",
+              "RelativeToolTip": "FoodHackBD\\Models\\FoodLog.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAcwBsAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T09:28:32.877Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Tamim\\FoodHack\\FoodHackBD\\Views\\SDG\\Index.cshtml",
+              "RelativeDocumentMoniker": "FoodHackBD\\Views\\SDG\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Tamim\\FoodHack\\FoodHackBD\\Views\\SDG\\Index.cshtml",
+              "RelativeToolTip": "FoodHackBD\\Views\\SDG\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-21T09:23:02.361Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SDGController.cs",
+              "DocumentMoniker": "C:\\Users\\Tamim\\FoodHack\\FoodHackBD\\Controllers\\SDGController.cs",
+              "RelativeDocumentMoniker": "FoodHackBD\\Controllers\\SDGController.cs",
+              "ToolTip": "C:\\Users\\Tamim\\FoodHack\\FoodHackBD\\Controllers\\SDGController.cs",
+              "RelativeToolTip": "FoodHackBD\\Controllers\\SDGController.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAmwCcAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T09:21:56.794Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "SDGImpactScoreViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Tamim\\FoodHack\\FoodHackBD\\Models\\SDGImpactScoreViewModel.cs",
+              "RelativeDocumentMoniker": "FoodHackBD\\Models\\SDGImpactScoreViewModel.cs",
+              "ToolTip": "C:\\Users\\Tamim\\FoodHack\\FoodHackBD\\Models\\SDGImpactScoreViewModel.cs",
+              "RelativeToolTip": "FoodHackBD\\Models\\SDGImpactScoreViewModel.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAwBAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T09:21:02.19Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Tamim\\FoodHack\\FoodHackBD\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "FoodHackBD\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Tamim\\FoodHack\\FoodHackBD\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "FoodHackBD\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAK4AAAAAAAAAAAAkwLcAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-21T09:03:41.553Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Tamim\\FoodHack\\FoodHackBD\\Views\\Waste\\Index.cshtml",
+              "RelativeDocumentMoniker": "FoodHackBD\\Views\\Waste\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Tamim\\FoodHack\\FoodHackBD\\Views\\Waste\\Index.cshtml",
+              "RelativeToolTip": "FoodHackBD\\Views\\Waste\\Index.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAA0AAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-21T08:59:15.184Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "WasteController.cs",
+              "DocumentMoniker": "C:\\Users\\Tamim\\FoodHack\\FoodHackBD\\Controllers\\WasteController.cs",
+              "RelativeDocumentMoniker": "FoodHackBD\\Controllers\\WasteController.cs",
+              "ToolTip": "C:\\Users\\Tamim\\FoodHack\\FoodHackBD\\Controllers\\WasteController.cs",
+              "RelativeToolTip": "FoodHackBD\\Controllers\\WasteController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwBkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T08:58:07.005Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Tamim\\FoodHack\\FoodHackBD\\Program.cs",
+              "RelativeDocumentMoniker": "FoodHackBD\\Program.cs",
+              "ToolTip": "C:\\Users\\Tamim\\FoodHack\\FoodHackBD\\Program.cs",
+              "RelativeToolTip": "FoodHackBD\\Program.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAhwCoAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T08:57:35.501Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "WasteEstimationService.cs",
+              "DocumentMoniker": "C:\\Users\\Tamim\\FoodHack\\FoodHackBD\\Services\\WasteEstimationService.cs",
+              "RelativeDocumentMoniker": "FoodHackBD\\Services\\WasteEstimationService.cs",
+              "ToolTip": "C:\\Users\\Tamim\\FoodHack\\FoodHackBD\\Services\\WasteEstimationService.cs",
+              "RelativeToolTip": "FoodHackBD\\Services\\WasteEstimationService.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAADEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T08:57:10.962Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "WasteEstimateResult.cs",
+              "DocumentMoniker": "C:\\Users\\Tamim\\FoodHack\\FoodHackBD\\Models\\WasteEstimateResult.cs",
+              "RelativeDocumentMoniker": "FoodHackBD\\Models\\WasteEstimateResult.cs",
+              "ToolTip": "C:\\Users\\Tamim\\FoodHack\\FoodHackBD\\Models\\WasteEstimateResult.cs",
+              "RelativeToolTip": "FoodHackBD\\Models\\WasteEstimateResult.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T08:56:19.437Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "FoodItem.cs",
+              "DocumentMoniker": "C:\\Users\\Tamim\\FoodHack\\FoodHackBD\\Models\\FoodItem.cs",
+              "RelativeDocumentMoniker": "FoodHackBD\\Models\\FoodItem.cs",
+              "ToolTip": "C:\\Users\\Tamim\\FoodHack\\FoodHackBD\\Models\\FoodItem.cs",
+              "RelativeToolTip": "FoodHackBD\\Models\\FoodItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T07:05:08.779Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Resource.cs",
+              "DocumentMoniker": "C:\\Users\\Tamim\\FoodHack\\FoodHackBD\\Models\\Resource.cs",
+              "RelativeDocumentMoniker": "FoodHackBD\\Models\\Resource.cs",
+              "ToolTip": "C:\\Users\\Tamim\\FoodHack\\FoodHackBD\\Models\\Resource.cs",
+              "RelativeToolTip": "FoodHackBD\\Models\\Resource.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T07:02:44.526Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "ExpirationRiskService.cs",
+              "DocumentMoniker": "C:\\Users\\Tamim\\FoodHack\\FoodHackBD\\Services\\ExpirationRiskService.cs",
+              "RelativeDocumentMoniker": "FoodHackBD\\Services\\ExpirationRiskService.cs",
+              "ToolTip": "C:\\Users\\Tamim\\FoodHack\\FoodHackBD\\Services\\ExpirationRiskService.cs",
+              "RelativeToolTip": "FoodHackBD\\Services\\ExpirationRiskService.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T06:49:47.48Z"
             }
           ]
         }

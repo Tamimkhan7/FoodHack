@@ -2,6 +2,7 @@
 using Microsoft.AspNetCore.Identity;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
+using static AppDbContext;
 
 [Authorize]
 public class InventoryController : Controller
@@ -19,6 +20,8 @@ public class InventoryController : Controller
     public async Task<IActionResult> Index()
     {
         var user = await _userManager.GetUserAsync(User);
+        // Automatically seed 20 dummy items for this user if none exist
+        await InventorySeeder.SeedAsync(_context, user.Id);
         var inventory = await _context.Inventories
                                 .Where(i => i.UserId == user.Id)
                                 .OrderByDescending(i => i.AddedDate)
